@@ -1,0 +1,14 @@
+{
+  "errorMsgConnection": "Kết nối Wifi/3G/GPRS bị gián đoạn, bạn vui lòng kiểm tra lại",
+  "errorMsg400": "Yêu cầu không hợp lệ, bạn vui lòng kiểm tra lại",
+  "errorMsg401": "Yêu cầu cần xác thực để tiếp tục, bạn vui lòng kiểm tra lại",
+  "errorMsg403": "Bạn không có quyền truy cập, bạn vui lòng kiểm tra lại",
+  "errorMsg404": "Không tìm thấy yêu cầu địa chỉ tại máy chủ, bạn vui lòng kiểm tra lại",
+  "errorMsg500": "Lỗi xử lý phía máy chủ, bạn vui lòng kiểm tra lại",
+  "errorMsg503": "Xin lỗi bạn vì sự bất tiện này. Hiện tại chúng tôi đang triển khai bảo trì hệ thống. Vui lòng thử lại sau!",
+  "errorMsg503Title": "Chúng tôi sẽ trở lại sớm!",
+  "errorTitle": "Rất tiếc",
+  "errorButton": "OK",
+  "understand": "Đã hiểu",
+  "serverError":"Hệ thống đã xảy ra lỗi. Vui lòng thử lại sau."
+}

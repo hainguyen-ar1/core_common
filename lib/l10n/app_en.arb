@@ -1,0 +1,14 @@
+{
+  "errorMsgConnection": "The connection Wifi/3G/GPRS was error, please check again",
+  "errorMsg400": "The request is invalid",
+  "errorMsg401": "The request requires user authentication",
+  "errorMsg403": "You don't have permission to access this resource",
+  "errorMsg404": "The server has not found anything matching the request",
+  "errorMsg500": "The server encountered an unexpected condition",
+  "errorMsg503": "Sorry for the inconvenience but we’re performing some maintenance at the moment. Please come back later!",
+  "errorMsg503Title": "We will back soon!",
+  "errorTitle": "Oops",
+  "errorButton": "OK",
+  "understand": "Agree",
+  "serverError":"An error occurred!. Please try again later!."
+}
